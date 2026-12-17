@@ -14,6 +14,8 @@ export default defineConfig({
         // otherwise miss it the same way it misses /RFtrueLink/.
         "https://vectrontechnologies.com/",
         "https://vectrontechnologies.com/RFtrueLink/",
+        // Static blog post shipped from public/, missed for the same reason.
+        "https://vectrontechnologies.com/blog/cubesat-gnssr-emerge/",
       ],
       serialize(item) {
         if (item.url === "https://vectrontechnologies.com/") {
